@@ -10,9 +10,13 @@ Operations on uploaded files
 # Methods
 `__construct(array $file)` contructor
 ### params
-`**Array** $file - array with file informations it required indexes are **name**,**size**,**tmp_name**,**error**`
+array $file - array with file informations it required indexes are **name**,**size**,**tmp_name**,**error**
 ### return
 `void`
-`getExtension()`
 
+***
+
+`getExtension()` 
+### return
+**string** extension of file - it only return last part of extension (eg if it's tar.gz file it will return gz")
 
