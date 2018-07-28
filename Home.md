@@ -8,7 +8,10 @@ Operations on uploaded files
 
 
 # Methods
-`## __construct(array $file)` contructor
+`__construct(array $file)` contructor
 ### params
 **Array** $file - array with file informations it required indexes are **name**,**size**,**tmp_name**,**error**
+### return void
+`getExtension()`
+
 
