@@ -8,7 +8,7 @@ Operations on uploaded files
 
 
 # Methods
-`## __consturct(array $file)`
+`## __construct(array $file)` contructor
 ### params
 **Array** $file - array with file informations it required indexes are **name**,**size**,**tmp_name**,**error**
 
