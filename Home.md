@@ -50,3 +50,33 @@ string file name
 `getBasename()` get file basename without extension
 ### return
 **string** file name without extension
+
+***
+
+## move
+`move(string $name, $chmod = 0655)` move upload file to target directory
+### params
+**string** $name - target file name, path to file
+**octal** $chmod - file permission, default 0655
+### return
+**boolean** true if file was moved and it exists, or false
+
+***
+## TargetDir
+`TargetDir(string $directory, $chmod = 0755)` creates directory if not exists
+### params
+**string** directory
+**octal** chmod file permissions, default: 0755
+### return
+**string** target directory with backslash at the end
+
+***
+
+## getMimeType
+`getMimeType()` returns mime type of file, first check if finfo class exist, if not return mime_content_type()
+
+***
+
+## getType
+`getType` return first part of mime type, might be useful to move uploaded file to its "type" directories
+
