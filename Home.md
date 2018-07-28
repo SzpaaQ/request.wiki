@@ -20,3 +20,12 @@ array $file - array with file informations it required indexes are **name**,**si
 ### return
 **string** extension of file - it only return last part of extension (eg if it's tar.gz file it will return gz")
 
+***
+`getName(boolean $extension = true)` get original file name
+### params
+**bool** $extension - default true, if false it will return filename without extension
+### return
+string file name
+
+***
+`getSize(string $type = 'KB')`
