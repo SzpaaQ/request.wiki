@@ -28,4 +28,14 @@ array $file - array with file informations it required indexes are **name**,**si
 string file name
 
 ***
-`getSize(string $type = 'KB')`
+`getSize(string $type = 'KB')` get file size
+### params
+**string** $type - unit, allowed types:
+* allowed types: 
+* KB: Kilobytes
+* MB: Megabytes
+* GB: Gigabytes
+* TB: Terabytes
+* bit: bites
+### return 
+**float** size of file in selected units
