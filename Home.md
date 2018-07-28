@@ -31,7 +31,6 @@ string file name
 `getSize(string $type = 'KB')` get file size
 ### params
 **string** $type - unit, allowed types:
-* allowed types: 
 * KB: Kilobytes
 * MB: Megabytes
 * GB: Gigabytes
@@ -39,3 +38,8 @@ string file name
 * bit: bites
 ### return 
 **float** size of file in selected units
+
+***
+`getBasename()` get file basename without extension
+### return
+**string** file name without extension
